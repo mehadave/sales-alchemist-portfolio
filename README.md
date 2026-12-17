@@ -2,13 +2,15 @@
 
 Personal portfolio for Solutions Engineering work — case studies, toolkit, and contact.
 
+**Live →** [sales-alchemist.vercel.app](https://sales-alchemist.vercel.app)
+
 ## Tech Stack
 
-- **React 18** + **Vite**
+- **React 18** + **Vite 8**
 - **Tailwind CSS**
 - **Framer Motion**
 - **Lucide React**
-- **React Router v6**
+- **React Router v7**
 
 ## Prerequisites
 
